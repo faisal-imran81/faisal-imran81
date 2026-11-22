@@ -29,6 +29,7 @@ interests:
   - AI Integration
   - Cloud infrastructure & DevOps
   - Forward devloped engineer
+  - Cloud Computing
 ```
 
 ---
@@ -82,7 +83,7 @@ interests:
 ## 💼 Experience
 
 **Frontend AI Engineering Intern — FlyRank AI** *(July 2026)*
-> Completed my AI Fluency & Frontend track. Built the AI-powered features, worked with prompt engineering workflows, and shipped a capstone Forge AI app using React, Tailwind, and the Gemini API....
+> Completed my AI Fluency & Frontend track. Built the AI powered features, worked with prompt engineering workflows, and shipped a capstone Forge AI app using React, Tailwind, and the Gemini API.
 
 ---
 
