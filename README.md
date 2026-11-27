@@ -32,23 +32,6 @@ location: Faisalabad, Pakistan
 
 ---
 
-## 🚀 Featured Project
-
-### 🧠 [Solace](https://github.com/faisal-imran81/Solace) · AI mental wellness companion
-
-A web app where people can talk through what's on their mind, keep a private journal and track their mood.
-
-- **AI chat** with token-by-token streaming, plus keyword-based crisis detection that surfaces helplines
-- **Journal** with AI sentiment tagging and a short reflection after each entry
-- **Mood tracker** and a **dashboard** with a 7-day mood chart and guided 4-7-8 breathing
-
-**Stack:** Next.js 16 · React 19 · TypeScript · Tailwind CSS v4 · FastAPI · Groq (Llama 3.1) · PostgreSQL · Prisma · Clerk · deployed on Vercel and Railway
-
-[![Live Demo](https://img.shields.io/badge/Live_Demo-3B82F6?style=for-the-badge&logo=vercel&logoColor=white)](https://solace-web-fm4f-gamma.vercel.app)
-[![Source](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faisal-imran81/Solace)
-
----
-
 ## 💼 Experience
 
 **Frontend AI Engineering Intern · FlyRank AI** *(July 2026)*
