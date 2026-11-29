@@ -20,7 +20,7 @@
 
 ## 👨‍💻 About Me
 
-Hey, I'm **Faisal** — a Computer Science student at FAST-NUCES who enjoys building things that actually work.
+Hey, I'm **Faisal Imran** — Final Year Computer Science student at FAST-NUCES who enjoys building things that actually work.
 
 I'm interested in the intersection of **full-stack development, AI integration, and cloud infrastructure**. I like taking an idea from a blank repository to a working product, experimenting with new technologies, and figuring out what happens behind the scenes when software goes live.
 
