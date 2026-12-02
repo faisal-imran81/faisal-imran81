@@ -30,7 +30,7 @@ Currently, I'm sharpening my engineering fundamentals and working towards becomi
 name: Faisal Imran
 role: Software Engineer in Progress
 education: BS Computer Science @ FAST-NUCES
-graduation: Expected 2027
+graduation: 2027
 experience: AI Intern @ FlyRank AI
 
 interests:
