@@ -96,19 +96,6 @@ A developer-focused platform built around code navigation and security workflows
 <tr>
 <td width="50%" valign="top">
 
-### ⚡ FlyRank Capstone
-
-**Full-Stack Development**
-
-A capstone project developed during my internship, using a JavaScript-based backend stack.
-
-`Node.js` `Express.js` `EJS` `JavaScript`
-
-[View Repository →](https://github.com/faisal-imran81/flyrank-capstone)
-
-</td>
-<td width="50%" valign="top">
-
 ### 🧪 More Experiments
 
 I enjoy exploring new ideas, testing technologies, and building projects that solve practical problems.
